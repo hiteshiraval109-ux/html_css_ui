@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family:arial,helvetica,sans-serif;
+        }
+        body{
+            margin: 0;
+        }
+        .nav{
+               background-color: white;
+               color: black;
+               padding: 15px 30px;
+               display: flex;
+               justify-content: space-between;
+               align-items: center;
+        }
+
+            .nav h1{
+                margin: 0;
+                font-size: 24px;
+                cursor: pointer;
+            }
+
+            .nav ul{
+                list-style-type: none;
+                display: flex;
+                margin: 0;
+                padding: 0;
+            }
+
+            .nav ul li{
+                margin: 0 15px;
+                cursor: pointer;
+            }
+
+            .hero{
+                background-image: url('https://img.freepik.com/free-photo/programming-background-collage_23-2149901782.jpg?w=2000');
+                background-size: cover;
+                display: flex;
+                height: 500px;
+                background-position: center;
+                color: black;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+
+            .hero h2{
+                font-size: 36px;
+                margin-bottom: 20px;
+            }
+
+            .hero-btn{
+                display: flex;
+                gap: 15px;
+            }
+
+            .hero-btn button{
+                padding: 10px;
+                border: none;
+                background-color: blue;
+                color: white;
+                font-size: 16px;
+                cursor: pointer;
+                border-radius: 6px;
+            }  
+            
+            .card-section{
+                display: flex;
+                gap: 20px;
+                justify-content: center;
+                padding: 60px 20px;
+                background-color: whitesmoke;
+            }
+
+            .card{
+                background-color: white;
+                border: 1px solid #ddd;
+                border-radius:10px;
+                padding: 20px;
+                width: 300px;
+                height: 400px;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+                text-align: center;
+            }
+
+            .card img{
+                width: 250px;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 7px;
+            }
+
+            .card h3{
+                margin: 15px 0 10px;
+            }
+
+            .card p{
+                font-size: 15px;
+                color: black;
+            }
+
+            .footer{
+                background-color: white;
+                color: black;
+                text-align: center;
+                padding: 15px;
+            }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <h1>html-css-landing-page</h1>
+        <ul>
+            <li>home</li>
+            <li>about</li>
+            <li>services</li>
+            <li>contact</li>
+        </ul>
+    </div>
+      
+    <div class="hero">
+        <h2>welcome to our site</h2>
+        <p>this is a website for making simple,responsive,modern html-css pages.</p>
+             
+        <div class="hero-btn">
+            <button>LEARN MORE</button>
+            <button>CONTACT</button>
+        </div>
+    </div>
+
+    <div class="card-section">
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/2177129473/photo/web-development-concept-businessman-touching-code-icon-on-virtual-interface-user-experience.jpg?s=1024x1024&w=is&k=20&c=LjZagPGJppR5P94ZUp43vrm6ao-0V8_J6_WqDA4j5J4=" alt="Web Development">
+            <h3>card one</h3>
+            <p>web Development concept: Businessman touching code icon on virtual interface, user experience, responsive design, backend architecture, frontend development.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1370031469/vector/programming-and-coding.jpg?s=2048x2048&w=is&k=20&c=74cc7-RaQV1doOpfP9QpiWNnPoPYo8IAOCzuwbm9M_c=" alt="Programming and Coding">
+            <h3>card two</h3>
+            <p>Programming and coding. Modern technologies, programming. Creation of pages for websites. Digital world and development of new programs and applications, laptop. Isometric vector illustration</p>
+        </div>
+
+        <div class="card">
+            <img src="https://media.istockphoto.com/id/1319504083/vector/php-programming-language-on-technological-background-with-code-elements.jpg?s=2048x2048&w=is&k=20&c=DC0PukEObcX_Pg5HxngyeYn996Rsf4XrNEpx-QushrY=" alt="PHP Programming">
+            <h3>card three</h3>
+            <p>Php programming language on technological background with code elements</p>
+        </div>
+    </div>
+   
+    <div class="footer">
+        &copy; 2025 mysite. All Rights Reserved.
+    </div>
+</body>
+</html>
